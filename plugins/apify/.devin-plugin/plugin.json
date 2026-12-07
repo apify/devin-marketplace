@@ -1,0 +1,15 @@
+{
+  "name": "apify",
+  "displayName": "Apify",
+  "description": "Run ready-made Actors from Apify, the largest marketplace of tools for AI, or build and publish your own",
+  "shortDescription": "Run or build Apify Actors for web data",
+  "homepage": "https://apify.com",
+  "repository": "https://github.com/apify/apify-devin-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/apify/apify-devin-plugin.git",
+      "sha": "a4df99da178adf942253e22efcea3ac6495c4dba"
+    }
+  ]
+}
